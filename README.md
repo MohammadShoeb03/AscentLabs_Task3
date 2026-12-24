@@ -30,7 +30,7 @@ This is a simple Java program I built for Ascent Labs Task 3. It manages college
 
 ## How to Run
 
-Open the project folder in CMD or a terminal and run:
+Make sure Java (JDK) is installed, then open the project folder in CMD or a terminal and run:
 
 ```bash
 javac *.java
