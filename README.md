@@ -28,11 +28,6 @@ This is a simple Java program I built for Ascent Labs Task 3. It manages college
 - How polymorphism and method overriding allow each role to behave differently.
 - Why input validation is important when handling values such as budget limits and approval amounts.
 
-## Future Improvements
-
-- Replace the fixed-size `Member[]` array with an `ArrayList` to manage members dynamically.
-- Add user input using `Scanner` so members can be added while the program is running.
-
 ## How to Run
 
 Open the project folder in CMD or a terminal and run:
