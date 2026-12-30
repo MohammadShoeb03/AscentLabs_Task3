@@ -1,35 +1,41 @@
 # Campus Club Manager
 
-This is a simple Java program I built for Ascent Labs Task 3. It manages college club members and their roles (President, Treasurer, and Volunteer) using Object-Oriented Programming (OOP).
+This is my Task 3 project for the Ascent Labs Java Internship. I made a simple Campus Club Manager program using Java. It is used to add club members and check their roles and permissions.
 
 ## What I Built
 
-- Created 5 separate Java files: `Member.java`, `President.java`, `Treasurer.java`, `Volunteer.java`, and `CampusClubManager.java`.
-- Created an abstract `Member` class with `name`, `id`, and `role` as `private final` fields, along with getter methods.
-- Made `getWork()` an abstract method so each role can define its own responsibilities.
-- Added default `approveBudget()` and `handleEvent()` methods in `Member` to handle actions that a role is not allowed to perform.
-- Extended `Member` in `President`, `Treasurer`, and `Volunteer` using inheritance and `super()` constructors.
-- Used method overriding to give each role its own permissions and behaviour.
-- Implemented a budget approval limit for the Treasurer (Rs. 5000).
-- Added validation in the Treasurer constructor to throw `IllegalArgumentException` if a negative budget limit is passed.
-- Created four members using a `Member[]` array, used loops to display their details and run event checks for a Coding Workshop, and tested budget permissions for each role.
+- Created 5 Java files: `Member.java`, `President.java`, `Treasurer.java`, `Volunteer.java`, and `CampusClubManager.java`.
+- Created an abstract `Member` class with name, ID, and role.
+- Created three roles: President, Treasurer, and Volunteer.
+- Used inheritance to connect all three role classes with the Member class.
+- Used method overriding to give each role different work and permissions.
+- Added budget approval functionality for the President and Treasurer.
+- Added a budget limit for the Treasurer.
+- Used `ArrayList` to store member details.
+- Used `Scanner` to take information from the user.
+- Added a menu using switch-case to select the member's role.
+- Used loops to display member details and check budget and event permissions.
 
 ## Problems I Faced
 
-- Initially, I thought about writing budget and event methods separately in every role class. This would have caused code duplication, so I used default methods in the parent `Member` class instead.
-- I initially missed the negative budget limit validation in `Treasurer`. I later added a check using `if (limit < 0)`.
+- Deciding which methods should be common in the `Member` class and which should be specific to each role.
+- Managing budget approval so that the President and Treasurer follow different rules.
+- Making sure invalid role choices and negative budget limits are handled properly.
 
 ## What I Learned
 
-- How abstract classes and `private final` fields work in Java.
-- How inheritance allows different role classes to reuse a common parent class.
-- How a single `Member[]` array can store different types of member objects.
-- How polymorphism and method overriding allow each role to behave differently.
-- Why input validation is important when handling values such as budget limits and approval amounts.
+- I learned how abstract classes work in Java.
+- I understood how inheritance helps to reuse code.
+- I learned how method overriding works.
+- I understood how polymorphism allows different objects to perform different actions.
+- I learned how to use `ArrayList` to store multiple members.
+- I also learned how to take user input using Scanner.
 
 ## How to Run
 
-Make sure Java (JDK) is installed, then open the project folder in CMD or a terminal and run:
+Make sure Java JDK is installed.
+
+Open the project folder in CMD or terminal and run:
 
 ```bash
 javac *.java
@@ -38,8 +44,9 @@ java CampusClubManager
 
 ## Technologies Used
 
-- Java (JDK)
-- Object-Oriented Programming (Abstraction, Inheritance, Polymorphism, and Encapsulation)
-- Arrays
-- Basic Exception Handling
-
+- Java (JDK 21)
+- OOP Concepts
+- ArrayList
+- Scanner
+- Switch-case
+- Loops
