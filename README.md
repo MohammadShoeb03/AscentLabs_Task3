@@ -44,7 +44,7 @@ java CampusClubManager
 
 ## Technologies Used
 
-- Java (JDK 21)
+- Java 
 - OOP Concepts
 - ArrayList
 - Scanner
