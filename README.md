@@ -18,7 +18,6 @@ This is a simple Java program I built for Ascent Labs Task 3. It manages college
 
 - Initially, I thought about writing budget and event methods separately in every role class. This would have caused code duplication, so I used default methods in the parent `Member` class instead.
 - I initially missed the negative budget limit validation in `Treasurer`. I later added a check using `if (limit < 0)`.
-- VS Code showed red errors even on basic Java elements like `String` and `System`. This confused me at first, but I checked the program using `javac *.java` in CMD, and it compiled and ran successfully.
 
 ## What I Learned
 
